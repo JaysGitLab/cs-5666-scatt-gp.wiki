@@ -1,0 +1,1 @@
+Teacher uses executable jar program that prompts for a folder containing multiple student Scratch program submissions. The SCATT program analyzes each submission and creates a text report of the analysis.
