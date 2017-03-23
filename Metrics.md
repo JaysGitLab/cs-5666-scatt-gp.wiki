@@ -6,7 +6,7 @@
 * Sounds
 * Costumes
 * Children
- * objName
+  * objName
  * Variables
  * Lists 
  * Scripts
