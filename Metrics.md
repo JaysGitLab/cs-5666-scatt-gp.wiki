@@ -7,12 +7,12 @@
 * Costumes
 * Children
   * objName
- * Variables
- * Lists 
- * Scripts
- * scriptComments
- * Sounds
- * costumes
+  * Variables
+  * Lists 
+  * Scripts
+  * scriptComments
+  * Sounds
+  * costumes
 * Info
- * scriptCount
- * spriteCount
+  * scriptCount
+  * spriteCount
