@@ -1,18 +1,21 @@
+From client:
 * int getSpriteCount() - how many sprites are there
 * String[] getSpriteNames() - each sprite has a unique name
 * int getScriptCountForSprite(String spriteName) - each sprite can have a number of scripts
+
+From JSON:
 * objName: Stage
-* Variables
-* Sounds
-* Costumes
-* Children
+* variables
+* sounds
+* costumes
+* children (sprites)
   * objName
-  * Variables
-  * Lists 
-  * Scripts
+  * variables
+  * lists 
+  * scripts
   * scriptComments
-  * Sounds
+  * sounds
   * costumes
-* Info
+* info
   * scriptCount
   * spriteCount
