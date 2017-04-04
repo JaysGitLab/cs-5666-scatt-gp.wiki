@@ -22,6 +22,3 @@ From JSON:
 * info (not always in same order)
   * scriptCount (overall)
   * spriteCount (overall)
-
-Notes:
-Does not handle special characters well. The project I downloaded was in a different language and the file turned them into crazy symbols for names. Everything else worked and displayed fine though.
