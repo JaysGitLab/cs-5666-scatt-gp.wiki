@@ -21,7 +21,6 @@ From JSON:
   * costumes (only for the sprites)
 * info (not always in same order)
   * scriptCount (overall)
-  * projectID (may be helpful later, such as to tell projects apart if they have same names)
   * spriteCount (overall)
 
 Notes:
