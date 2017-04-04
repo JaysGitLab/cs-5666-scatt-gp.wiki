@@ -2,6 +2,7 @@
 * Completed both stories on time
 * Had sit-together sessions weekly
 * makefile builds and tests everything in < 10 minutes
+* Learned new API - parsing JSON in Java
 * Practiced test-first programming
 * Practiced incremental design
 
