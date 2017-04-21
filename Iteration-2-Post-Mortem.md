@@ -7,6 +7,7 @@
 * Better workflow - merging master into current working branch before submitting pull request (and if changes to master are pushed after pull request has been submitted (before pull request merged)
 # Action items (TODO for future iterations)
 * Implement use of changelog so changes during iteration are documented
+* Change workflow so developer adding count/submission functions also implements them in the report
 # Agile principles
 ## Single Responsibility Principle
 * Smell: Immobility. Refactored FileUtils methods out of Submission class (decoupling - can use FileUtils apart from Scatt).
