@@ -1,9 +1,12 @@
 # What went  well
-
+* Added a Slack channel for more immediate communication
+* Did a better job of defining tasks (more granular) for the story and issues in the project
 # Could've gone better
-
+* Better communication about changes to code done during iteration by different team members
+* Waiting for final pull request approval before pushing to master
+* Better workflow - merging master into current working branch before submitting pull request (and if changes to master are pushed after pull request has been submitted (before pull request merged)
 # Action items (TODO for future iterations)
-
+* Implement use of changelog so changes during iteration are documented
 # Agile principles
 ## Single Responsibility Principle
 * Smell: Immobility. Refactored FileUtils methods out of Submission class (decoupling - can use FileUtils apart from Scatt).
