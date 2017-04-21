@@ -1,3 +1,5 @@
+//Note the -- lines have () to make them stay as they appear on the report  
+
 SCATT Report
 
 File: filename1  
