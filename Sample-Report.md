@@ -1,17 +1,25 @@
-//Note the -- lines have () to make them stay as they appear on the report  
-
 SCATT Report
 
 File: filename1  
-(---------------------------------)  
+\---------------------------------  
 Script Count Total: 0  
-Sprite Count Total: 0
-
-(---------------------------------)
+Sprite Count Total: 0  
+Control Blocks: 0  
+Data Blocks: 0  
+Event Blocks: 0  
+Looks Blocks: 0  
+More Blocks Blocks: 0  
+Motion Blocks: 0  
+Operator Blocks: 0  
+Pen Blocks: 0  
+Sensing Blocks: 0  
+Sound Blocks: 0
 
 Stage Counts  
+\---------------------------------  
 Scripts: 0  
 Variables: 0  
+Lists: 0  
 ScriptComments: 0  
 Sounds: 0  
 Costumes: 0  
@@ -26,22 +34,45 @@ Pen Blocks: 0
 Sensing Blocks: 0  
 Sound Blocks: 0  
 
-(--------------------------------)
-
 Sprite Counts  
+\---------------------------------  
 Sprite: name1  
 Scripts: 0  
 Variables: 0  
+Lists: 0  
 ScriptComments: 0  
 Sounds: 0  
 Costumes: 0  
+Control Blocks: 0  
+Data Blocks: 0  
+Event Blocks: 0  
+Looks Blocks: 0  
+More Blocks Blocks: 0  
+Motion Blocks: 0  
+Operator Blocks: 0  
+Pen Blocks: 0  
+Sensing Blocks: 0  
+Sound Blocks: 0
 
 Sprite: name2  
 Scripts: 0  
 Variables: 0  
+Lists: 0  
 ScriptComments: 0  
 Sounds: 0  
 Costumes: 0  
+Control Blocks: 0  
+Data Blocks: 0  
+Event Blocks: 0  
+Looks Blocks: 0  
+More Blocks Blocks: 0  
+Motion Blocks: 0  
+Operator Blocks: 0  
+Pen Blocks: 0  
+Sensing Blocks: 0  
+Sound Blocks: 0
+
+\~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 File: filename2  
 .  
