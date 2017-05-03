@@ -8,7 +8,9 @@
 # Could've gone better
 * Better task selection - we picked a few tasks that should have been left for later in the design
 * Better design discussion - more in depth discussion of what the tasks were actually going to include
+* Ensure there is not too segmented "code ownership": that no one person "owns" a functionality or aspect of the software
 # Action items (TODO for future iterations)
+* Re-access design, look for code smells to ensure we don't allow any code rot
 Backlog of possible future issues
 * Add report options (summary report vs detailed report)
 * Design/develop user interface (OS independent executable JAR)
