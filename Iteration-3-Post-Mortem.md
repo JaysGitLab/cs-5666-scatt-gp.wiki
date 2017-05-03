@@ -11,6 +11,7 @@
 * Ensure there is not too segmented "code ownership": that no one person "owns" a functionality or aspect of the software
 # Action items (TODO for future iterations)
 * Re-access design, look for code smells to ensure we don't allow any code rot
+
 Backlog of possible future issues
 * Add report options (summary report vs detailed report)
 * Design/develop user interface (OS independent executable JAR)
